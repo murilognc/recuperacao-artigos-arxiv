@@ -84,4 +84,4 @@ python eval/evaluate.py \
 
 ## Vídeo de apresentação
 
-URL: _https://..._
+URL: _https://drive.google.com/drive/folders/1uk64H8rB1EL-f-fgiZ1TxBBtDXaMpz_a?usp=sharing_
